@@ -1,0 +1,130 @@
+0 verbose cli /usr/bin/node-18 /usr/bin/npm
+1 info using npm@10.8.2
+2 info using node@v18.20.8
+3 silly config load:file:/usr/lib/nodejs18/lib/node_modules/npm/npmrc
+4 silly config load:file:/home/ec2-user/.npmrc
+5 silly config load:file:/etc/npmrc
+6 verbose title npm install mysql2
+7 verbose argv "install" "mysql2"
+8 verbose logfile logs-max:10 dir:/home/ec2-user/.npm/_logs/2026-04-16T23_14_02_477Z-
+9 verbose logfile /home/ec2-user/.npm/_logs/2026-04-16T23_14_02_477Z-debug-0.log
+10 silly packumentCache heap:493355008 maxSize:123338752 maxEntrySize:61669376
+11 silly logfile done cleaning log files
+12 silly idealTree buildDeps
+13 silly fetch manifest mysql2@*
+14 silly packumentCache full:https://registry.npmjs.org/mysql2 cache-miss
+15 http fetch GET 200 https://registry.npmjs.org/npm 161ms
+16 http fetch GET 200 https://registry.npmjs.org/mysql2 178ms (cache miss)
+17 silly packumentCache full:https://registry.npmjs.org/mysql2 set size:undefined disposed:false
+18 silly fetch manifest @types/node@>= 8
+19 silly packumentCache full:https://registry.npmjs.org/@types%2fnode cache-miss
+20 http fetch GET 200 https://registry.npmjs.org/@types%2fnode 259ms (cache miss)
+21 silly packumentCache full:https://registry.npmjs.org/@types%2fnode set size:undefined disposed:false
+22 silly placeDep ROOT mysql2@3.22.0 OK for:  want: *
+23 silly placeDep ROOT @types/node@25.6.0 OK for: mysql2@3.22.0 want: >= 8
+24 silly fetch manifest long@^5.3.2
+25 silly packumentCache full:https://registry.npmjs.org/long cache-miss
+26 http fetch GET 200 https://registry.npmjs.org/long 51ms (cache miss)
+27 silly packumentCache full:https://registry.npmjs.org/long set size:undefined disposed:false
+28 silly fetch manifest denque@^2.1.0
+29 silly packumentCache full:https://registry.npmjs.org/denque cache-miss
+30 http fetch GET 200 https://registry.npmjs.org/denque 41ms (cache miss)
+31 silly packumentCache full:https://registry.npmjs.org/denque set size:undefined disposed:false
+32 silly fetch manifest lru.min@^1.1.4
+33 silly packumentCache full:https://registry.npmjs.org/lru.min cache-miss
+34 http fetch GET 200 https://registry.npmjs.org/lru.min 79ms (cache miss)
+35 silly packumentCache full:https://registry.npmjs.org/lru.min set size:undefined disposed:false
+36 silly fetch manifest iconv-lite@^0.7.2
+37 silly packumentCache full:https://registry.npmjs.org/iconv-lite cache-miss
+38 http fetch GET 200 https://registry.npmjs.org/iconv-lite 47ms (cache miss)
+39 silly packumentCache full:https://registry.npmjs.org/iconv-lite set size:undefined disposed:false
+40 silly fetch manifest sql-escaper@^1.3.3
+41 silly packumentCache full:https://registry.npmjs.org/sql-escaper cache-miss
+42 http fetch GET 200 https://registry.npmjs.org/sql-escaper 56ms (cache miss)
+43 silly packumentCache full:https://registry.npmjs.org/sql-escaper set size:undefined disposed:false
+44 silly fetch manifest aws-ssl-profiles@^1.1.2
+45 silly packumentCache full:https://registry.npmjs.org/aws-ssl-profiles cache-miss
+46 http fetch GET 200 https://registry.npmjs.org/aws-ssl-profiles 79ms (cache miss)
+47 silly packumentCache full:https://registry.npmjs.org/aws-ssl-profiles set size:undefined disposed:false
+48 silly fetch manifest generate-function@^2.3.1
+49 silly packumentCache full:https://registry.npmjs.org/generate-function cache-miss
+50 http fetch GET 200 https://registry.npmjs.org/generate-function 50ms (cache miss)
+51 silly packumentCache full:https://registry.npmjs.org/generate-function set size:undefined disposed:false
+52 silly fetch manifest named-placeholders@^1.1.6
+53 silly packumentCache full:https://registry.npmjs.org/named-placeholders cache-miss
+54 http fetch GET 200 https://registry.npmjs.org/named-placeholders 62ms (cache miss)
+55 silly packumentCache full:https://registry.npmjs.org/named-placeholders set size:undefined disposed:false
+56 silly fetch manifest undici-types@~7.19.0
+57 silly packumentCache full:https://registry.npmjs.org/undici-types cache-miss
+58 http fetch GET 200 https://registry.npmjs.org/undici-types 58ms (cache miss)
+59 silly packumentCache full:https://registry.npmjs.org/undici-types set size:undefined disposed:false
+60 silly placeDep ROOT undici-types@7.19.2 OK for: @types/node@25.6.0 want: ~7.19.0
+61 silly placeDep ROOT aws-ssl-profiles@1.1.2 OK for: mysql2@3.22.0 want: ^1.1.2
+62 silly placeDep ROOT denque@2.1.0 OK for: mysql2@3.22.0 want: ^2.1.0
+63 silly placeDep ROOT generate-function@2.3.1 OK for: mysql2@3.22.0 want: ^2.3.1
+64 silly placeDep ROOT iconv-lite@0.7.2 OK for: mysql2@3.22.0 want: ^0.7.2
+65 silly placeDep ROOT long@5.3.2 OK for: mysql2@3.22.0 want: ^5.3.2
+66 silly placeDep ROOT lru.min@1.1.4 OK for: mysql2@3.22.0 want: ^1.1.4
+67 silly placeDep ROOT named-placeholders@1.1.6 OK for: mysql2@3.22.0 want: ^1.1.6
+68 silly placeDep ROOT sql-escaper@1.3.3 OK for: mysql2@3.22.0 want: ^1.3.3
+69 silly fetch manifest is-property@^1.0.2
+70 silly packumentCache full:https://registry.npmjs.org/is-property cache-miss
+71 http fetch GET 200 https://registry.npmjs.org/is-property 32ms (cache miss)
+72 silly packumentCache full:https://registry.npmjs.org/is-property set size:undefined disposed:false
+73 silly fetch manifest safer-buffer@>= 2.1.2 < 3.0.0
+74 silly packumentCache full:https://registry.npmjs.org/safer-buffer cache-miss
+75 http fetch GET 200 https://registry.npmjs.org/safer-buffer 69ms (cache miss)
+76 silly packumentCache full:https://registry.npmjs.org/safer-buffer set size:undefined disposed:false
+77 silly placeDep ROOT is-property@1.0.2 OK for: generate-function@2.3.1 want: ^1.0.2
+78 silly placeDep ROOT safer-buffer@2.1.2 OK for: iconv-lite@0.7.2 want: >= 2.1.2 < 3.0.0
+79 silly reify moves {}
+80 silly tarball no local data for safer-buffer@https://registry.npmjs.org/safer-buffer/-/safer-buffer-2.1.2.tgz. Extracting by manifest.
+81 silly tarball no local data for is-property@https://registry.npmjs.org/is-property/-/is-property-1.0.2.tgz. Extracting by manifest.
+82 silly tarball no local data for sql-escaper@https://registry.npmjs.org/sql-escaper/-/sql-escaper-1.3.3.tgz. Extracting by manifest.
+83 silly tarball no local data for named-placeholders@https://registry.npmjs.org/named-placeholders/-/named-placeholders-1.1.6.tgz. Extracting by manifest.
+84 silly tarball no local data for lru.min@https://registry.npmjs.org/lru.min/-/lru.min-1.1.4.tgz. Extracting by manifest.
+85 silly tarball no local data for long@https://registry.npmjs.org/long/-/long-5.3.2.tgz. Extracting by manifest.
+86 silly tarball no local data for iconv-lite@https://registry.npmjs.org/iconv-lite/-/iconv-lite-0.7.2.tgz. Extracting by manifest.
+87 silly tarball no local data for generate-function@https://registry.npmjs.org/generate-function/-/generate-function-2.3.1.tgz. Extracting by manifest.
+88 silly tarball no local data for denque@https://registry.npmjs.org/denque/-/denque-2.1.0.tgz. Extracting by manifest.
+89 silly tarball no local data for aws-ssl-profiles@https://registry.npmjs.org/aws-ssl-profiles/-/aws-ssl-profiles-1.1.2.tgz. Extracting by manifest.
+90 silly tarball no local data for undici-types@https://registry.npmjs.org/undici-types/-/undici-types-7.19.2.tgz. Extracting by manifest.
+91 silly tarball no local data for @types/node@https://registry.npmjs.org/@types/node/-/node-25.6.0.tgz. Extracting by manifest.
+92 silly tarball no local data for mysql2@https://registry.npmjs.org/mysql2/-/mysql2-3.22.0.tgz. Extracting by manifest.
+93 http fetch GET 200 https://registry.npmjs.org/safer-buffer/-/safer-buffer-2.1.2.tgz 87ms (cache miss)
+94 http fetch GET 200 https://registry.npmjs.org/is-property/-/is-property-1.0.2.tgz 86ms (cache miss)
+95 http fetch GET 200 https://registry.npmjs.org/lru.min/-/lru.min-1.1.4.tgz 150ms (cache miss)
+96 http fetch GET 200 https://registry.npmjs.org/denque/-/denque-2.1.0.tgz 178ms (cache miss)
+97 http fetch GET 200 https://registry.npmjs.org/generate-function/-/generate-function-2.3.1.tgz 188ms (cache miss)
+98 http fetch GET 200 https://registry.npmjs.org/named-placeholders/-/named-placeholders-1.1.6.tgz 193ms (cache miss)
+99 http fetch GET 200 https://registry.npmjs.org/sql-escaper/-/sql-escaper-1.3.3.tgz 212ms (cache miss)
+100 http fetch GET 200 https://registry.npmjs.org/long/-/long-5.3.2.tgz 221ms (cache miss)
+101 http fetch GET 200 https://registry.npmjs.org/undici-types/-/undici-types-7.19.2.tgz 263ms (cache miss)
+102 http fetch GET 200 https://registry.npmjs.org/aws-ssl-profiles/-/aws-ssl-profiles-1.1.2.tgz 265ms (cache miss)
+103 http fetch GET 200 https://registry.npmjs.org/iconv-lite/-/iconv-lite-0.7.2.tgz 316ms (cache miss)
+104 http fetch GET 200 https://registry.npmjs.org/mysql2/-/mysql2-3.22.0.tgz 363ms (cache miss)
+105 http fetch GET 200 https://registry.npmjs.org/@types/node/-/node-25.6.0.tgz 380ms (cache miss)
+106 silly ADD node_modules/safer-buffer
+107 silly ADD node_modules/is-property
+108 silly ADD node_modules/sql-escaper
+109 silly ADD node_modules/named-placeholders
+110 silly ADD node_modules/lru.min
+111 silly ADD node_modules/long
+112 silly ADD node_modules/iconv-lite
+113 silly ADD node_modules/generate-function
+114 silly ADD node_modules/denque
+115 silly ADD node_modules/aws-ssl-profiles
+116 silly ADD node_modules/undici-types
+117 silly ADD node_modules/@types/node
+118 silly ADD node_modules/mysql2
+119 verbose cwd /home/ec2-user
+120 verbose os Linux 6.1.166-197.305.amzn2023.x86_64
+121 verbose node v18.20.8
+122 verbose npm  v10.8.2
+123 notice
+123 notice New [31mmajor[39m version of npm available! [31m10.8.2[39m -> [34m11.12.1[39m
+123 notice Changelog: [34mhttps://github.com/npm/cli/releases/tag/v11.12.1[39m
+123 notice To update run: [4mnpm install -g npm@11.12.1[24m
+123 notice  { force: true, [Symbol(proc-log.meta)]: true }
+124 verbose exit 0
+125 info ok
